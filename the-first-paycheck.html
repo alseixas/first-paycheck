@@ -258,7 +258,7 @@ var ROUNDS = [
     ]
   },
   {
-    title:"The busy week", take:3, secs:20,
+    title:"The busy week", take:3, secs:15,
     setup:"Midterms hit. You have about three free hours this week, and you have 20 seconds to decide what they are for.",
     opts:[
       {k:"A", text:"Too busy. You’ll sort out money after midterms.", ob:"lazy",
@@ -432,7 +432,7 @@ function choose(k){
     });
     $("#deltas").innerHTML = d || '<span class="chip">Nothing changed</span>';
     $("#outbox").hidden = false;
-    var nb = $("#next"), label = nb.textContent, left = 10, adv;
+    var nb = $("#next"), label = nb.textContent, left = 5, adv;
     function go(){
       clearInterval(adv);
       if(S.screen!=="result") return;
