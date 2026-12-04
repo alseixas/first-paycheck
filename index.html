@@ -432,7 +432,7 @@ function choose(k){
     });
     $("#deltas").innerHTML = d || '<span class="chip">Nothing changed</span>';
     $("#outbox").hidden = false;
-    var nb = $("#next"), label = nb.textContent, left = 10, adv;
+    var nb = $("#next"), label = nb.textContent, left = 5, adv;
     function go(){
       clearInterval(adv);
       if(S.screen!=="result") return;
